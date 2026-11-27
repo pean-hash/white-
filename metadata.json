@@ -1,0 +1,6 @@
+{
+  "name": "蘿蔔博物誌",
+  "description": "從田間風土、品種圖鑑到餐桌料理的深度蘿蔔文化網誌",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
